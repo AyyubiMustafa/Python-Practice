@@ -22,6 +22,10 @@ My Python practice files — the basics through data structures, written while l
 | Functions | [functions/](functions/) | Defining and calling functions |
 | Calculator | [calculator/](calculator/) | A calculator built with dictionaries, sets and operators |
 | Practice Questions | [practice-questions/](practice-questions/) | Practice questions: name length, counting `$` in a string |
+| Conditional Structure | [conditional-structure/](conditional-structure/) | 16 if-condition questions: positive/negative, even/odd, grades, leap year, BMI, quadratic roots |
+| If-Else Assignment | [if-else-assignment/](if-else-assignment/) | 25 if-else questions in 5 sections: discounts, tax, shopping, travel, grades |
+| For Loop Practice | [for-loop-practice/](for-loop-practice/) | For-loop questions: counting, even/odd, sum to N, tables, digit count |
+| Loops Assignment | [loops-assignment/](loops-assignment/) | 13 loop questions + 26 mini programs: cart, ATM, banking, booking systems |
 
 ## How to run
 
@@ -31,7 +35,7 @@ Python 3, no extra packages needed. Open a topic folder and run its file:
 python3 variables/variables.py
 ```
 
-Files that ask for input (`input.py`, `calculator.py`, `function.py`, `QFP_01.py`, and some questions in `Loops.py` and `conditionalStatement.py`) run in the terminal — type your answer when asked.
+Files that ask for input (`input.py`, `calculator.py`, `function.py`, `QFP_01.py`, some questions in `Loops.py` and `conditionalStatement.py`, and all four new assignment files) run in the terminal — type your answer when asked.
 
 ## Author
 
